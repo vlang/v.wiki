@@ -29,7 +29,7 @@ Due to its small size and very fast compile speeds, V downloads TCC automaticall
 | C Compiler           | Compile speed | Disk usage  | Optimizations (with `-prod`) |
 |---------------------:|---------------|-------------|---------------|
 | TCC (default)        | very fast     | very low    | very few      |
-| MinGW (GCC/clang)    | slow          | medium      | very many     |
+| MinGW (GCC/clang)    | slow          | medium      | many          |
 | Visual Studio (MSVC) | medium        | very high   | many          |
 
 ### TCC
