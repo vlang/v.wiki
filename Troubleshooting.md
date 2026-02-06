@@ -1,3 +1,4 @@
+# General
 You can see how V invokes the C backend compiler with `v -showcc file.v`.
 
 You can produce a .c file, *without* compiling it further with `v -o file.c file.v` . 
@@ -34,3 +35,7 @@ If you get this error while running the V REPL, and you are using msvc:
 set VFLAGS=-cc msvc
 v.exe runrepl
 ```
+
+# Problems with GCC > 12.0 and -prod
+
+Try passing `-prod -cc gcc -cflags -fno-inline-small-functions` if you experience weird bugs, that you can not reproduce without -prod , and if your system is using gcc version 12.0 or bigger.
